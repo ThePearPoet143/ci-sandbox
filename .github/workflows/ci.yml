@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   core:
-    uses: ThePearPoet143/ci/.github/workflows/core.yml@v0.7.0
+    uses: ThePearPoet143/ci/.github/workflows/core-ts.yml@lishiyuadev/hq-68-test-check-names-pinned-node-and-dry-run
     with:
       issue-prefix: HQ
       size-ignored: 'docs/**'
