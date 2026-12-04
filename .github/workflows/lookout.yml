@@ -1,4 +1,4 @@
-# lookout's core checks and their report, from the FAB-11 branch: https://github.com/ThePearPoet143/lookout
+# lookout's core checks and their report, called from its FAB-11 branch: https://github.com/ThePearPoet143/lookout
 name: lookout
 
 on:
