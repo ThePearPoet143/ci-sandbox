@@ -1,0 +1,16 @@
+# lookout's core checks and their report, from the FAB-11 branch: https://github.com/ThePearPoet143/lookout
+name: lookout
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  lookout:
+    permissions:
+      contents: read
+      pull-requests: write
+    uses: ThePearPoet143/lookout/.github/workflows/core.yml@lishiyuadev/fab-11-the-checks-report-runs-from-lookout
