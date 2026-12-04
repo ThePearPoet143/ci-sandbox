@@ -1,0 +1,16 @@
+# lookout's core checks, from the FAB-7 branch, to show the branch check failing a commit without its key. Never merge.
+name: lookout
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  lookout:
+    permissions:
+      contents: read
+      pull-requests: write
+    uses: ThePearPoet143/lookout/.github/workflows/core.yml@lishiyuadev/fab-7-the-branch-check-runs-from-lookout
