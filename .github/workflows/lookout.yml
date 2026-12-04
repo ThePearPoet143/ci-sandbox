@@ -1,0 +1,16 @@
+# lookout's core checks, from the FAB-45 branch, to show the new description shape. Never merge.
+name: lookout
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  lookout:
+    permissions:
+      contents: read
+      pull-requests: write
+    uses: ThePearPoet143/lookout/.github/workflows/core.yml@lishiyuadev/fab-45-pr-descriptions-lead-with-what-changed
