@@ -1,0 +1,13 @@
+# lookout's core checks, from the FAB-8 branch, to show the secret scan failing.
+name: lookout
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  lookout:
+    uses: ThePearPoet143/lookout/.github/workflows/core.yml@lishiyuadev/fab-8-the-secret-scan-runs-from-lookout
