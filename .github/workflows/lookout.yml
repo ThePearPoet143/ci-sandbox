@@ -1,0 +1,15 @@
+# lookout's core checks: https://github.com/ThePearPoet143/lookout
+name: lookout
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  lookout:
+    uses: ThePearPoet143/lookout/.github/workflows/core.yml@dev
+    with:
+      issue-prefix: FAB
