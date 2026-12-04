@@ -1,4 +1,4 @@
-# Proof for FAB-10: lookout's review:ai status, from lookout's branch. Never merge.
+# Proof for FAB-10: lookout's review:ai status, from lookout's branch. Never merge. A new push resets it.
 name: lookout-review
 
 on:
