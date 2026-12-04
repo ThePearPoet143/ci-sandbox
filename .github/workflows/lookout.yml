@@ -1,0 +1,16 @@
+# lookout's core checks, from the FAB-6 branch, to show the size label following the pull request. Never merge.
+name: lookout
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  lookout:
+    permissions:
+      contents: read
+      pull-requests: write
+    uses: ThePearPoet143/lookout/.github/workflows/core.yml@lishiyuadev/fab-6-the-size-check-and-its-labels-run-from
