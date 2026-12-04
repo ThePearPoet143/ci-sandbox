@@ -1,0 +1,15 @@
+# HQ-67 test: call the TypeScript text check from ci's test branch, as another repo would.
+name: hq67-ts
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  text-ts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: ThePearPoet143/ci/.github/actions/text-check-ts@lishiyuadev/hq-67-test-the-text-check-in-typescript-gives
+        with:
+          issue-prefix: HQ
