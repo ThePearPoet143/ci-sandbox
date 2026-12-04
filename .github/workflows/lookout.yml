@@ -1,0 +1,13 @@
+# lookout's core checks, from the FAB-5 branch, to show a revert needs a Reverts line.
+name: lookout
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  lookout:
+    uses: ThePearPoet143/lookout/.github/workflows/core.yml@lishiyuadev/fab-5-a-revert-pr-names-the-pr-it-undoes
