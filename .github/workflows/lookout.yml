@@ -1,0 +1,16 @@
+# lookout's core checks, from the FAB-39 branch, to show the test-first check passing a test pushed before its code. Never merge.
+name: lookout
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  lookout:
+    permissions:
+      contents: read
+      pull-requests: write
+    uses: ThePearPoet143/lookout/.github/workflows/core.yml@lishiyuadev/fab-39-the-failing-test-commit-comes-before-the
